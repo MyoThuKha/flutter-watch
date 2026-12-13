@@ -1,3 +1,6 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Machine-local agent instructions (contains this device's Obsidian vault path).
+/AGENTS.md
